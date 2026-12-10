@@ -21,6 +21,7 @@ If you are running an environment or testing ground, once done please turn it of
 If creating a specs or plan, please write it in hierarchy like FLOW: [Flow Name] -> [Node 1: Name of step] -> `> Some description` -> L1, L2, L3, L4, L5
 This is coming from Domain Driven Design where each mimics a real business operation system to match the application system.
 Like:
+```
 # Flow 1: Customer Booking
 Level 1: Landing Page
 > User went to this page as the starting point. Like from search engine to this.
@@ -37,6 +38,7 @@ L1: Authentication feature
       //L4 and L5 is like what color and what component and what kind of backend looks like.
   L2: Register -> Verification -> Auth
     ...
+```
 If a node like needs branching like it has two choices just use Node [nth].[nth] like that.
 If flow will need or use the same components, just type Node [nth].[nth]/[Level] like L2: -> Node 2/L2  //Like let's say user is not yet logged then it maybe a modal or go to next page using this form.
 
